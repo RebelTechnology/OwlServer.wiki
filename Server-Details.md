@@ -1,0 +1,21 @@
+Live server: nestor.pingdynasty.com http://hoxtonowl.com
+
+OwlServer master checked out to `/var/www/hoxtonowl.com/subdomains/www/OwlServer`
+
+Deployed to e.g. `/var/www/hoxtonowl.com/subdomains/www/httpdocs/wp-content/themes/hoxton-owl-2014`
+
+Deployment script `/var/www/hoxtonowl.com/subdomains/www/deployment/deploy-website.sh`
+
+Database files in `/var/lib/mysql/` and `/var/lib/mongodb`.
+
+Startup scripts:
+```
+/etc/init.d/mysql
+/etc/init.d/mongod
+/etc/init.d/owl-api
+/etc/init.d/apache2
+```
+
+API available on http://hoxtonowl.com:3000/, routed through apache on http://hoxtonowl.com/api/.
+
+API documentation: https://github.com/pingdynasty/OwlServer/tree/master/web/api
