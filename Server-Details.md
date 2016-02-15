@@ -1,4 +1,5 @@
-Live server: nestor.pingdynasty.com http://hoxtonowl.com
+# Live server
+nestor.pingdynasty.com http://hoxtonowl.com
 
 OwlServer master checked out to `/var/www/hoxtonowl.com/subdomains/www/OwlServer`
 
@@ -19,3 +20,14 @@ Startup scripts:
 API available on http://hoxtonowl.com:3000/, routed through apache on http://hoxtonowl.com/api/.
 
 API documentation: https://github.com/pingdynasty/OwlServer/tree/master/web/api
+
+# Staging server
+ulrike.pingdynasty.com https://staging.hoxtonowl.com
+
+Restart with:
+```
+sudo service owl-api restart
+sudo service apache2 restart
+```
+
+Deployed to `/var/www/hoxtonowl.com/staging` and/or `/srv/owl/`
