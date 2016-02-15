@@ -24,6 +24,12 @@ API documentation: https://github.com/pingdynasty/OwlServer/tree/master/web/api
 # Staging server
 ulrike.pingdynasty.com https://staging.hoxtonowl.com
 
+Deploy with
+```
+sudo bash /var/www/hoxtonowl.com/staging/deployment/deploy-website.
+sh 
+```
+
 Restart with:
 ```
 sudo service owl-api restart
