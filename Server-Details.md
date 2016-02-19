@@ -5,7 +5,7 @@ OwlServer master checked out to `/var/www/hoxtonowl.com/subdomains/www/OwlServer
 
 Deployed to e.g. `/var/www/hoxtonowl.com/subdomains/www/httpdocs/wp-content/themes/hoxton-owl-2014`
 
-Deployment script `/var/www/hoxtonowl.com/subdomains/www/deployment/deploy-website.sh`
+Deployment script `/var/www/hoxtonowl.com/subdomains/www/deployment/deploy-website.sh` and `/srv/owl/deployment/deploy-api.sh`
 
 Database files in `/var/lib/mysql/` and `/var/lib/mongodb`.
 
@@ -28,6 +28,7 @@ Deploy with
 ```
 sudo bash /var/www/hoxtonowl.com/staging/deployment/deploy-website.
 sh 
+sudo bash /srv/owl/deployment/deploy-api.sh
 ```
 
 Restart with:
