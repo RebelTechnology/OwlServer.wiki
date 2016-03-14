@@ -38,3 +38,14 @@ sudo service apache2 restart
 ```
 
 Deployed to `/var/www/hoxtonowl.com/staging` and/or `/srv/owl/`
+
+# Logs
+API Node.JS logs are in
+```
+/var/log/owl-api.log
+/var/log/owl-api.err
+```
+_or_ in
+```
+/var/log/daemon.log
+```
