@@ -49,3 +49,7 @@ _or_ in
 ```
 /var/log/daemon.log
 ```
+_and/or_
+```
+/var/log/syslog
+```
