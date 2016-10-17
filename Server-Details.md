@@ -53,3 +53,15 @@ _and/or_
 ```
 /var/log/syslog
 ```
+
+# SSL Certificates
+To update:
+* `$ cd /home/psylocibe/letsencrypt`
+* `$ ./letsencrypt-auto`
+* Enter your sudo password when requested.
+* An ncurses-based interface pops up. Unselect all domains apart from `www.hoxtonowl.com` and `hoxtonowl.com`.
+* Press enter.
+
+Remember that letsencrypt's certificates expire every 90 days, so put the next expiry date in your diary.
+
+Note: letsencrypt is in my home directory, but it is basically a git repository with python scripts in it. Feel free to move it around or to clone the repo somewhere else.
