@@ -53,6 +53,12 @@ _and/or_
 ```
 /var/log/syslog
 ```
+_and_
+```
+/var/www/hoxtonowl.com/subdomains/www/logs/error.log
+/var/www/hoxtonowl.com/subdomains/www/logs/access.log
+
+```
 
 # SSL Certificates
 To update:
@@ -65,3 +71,6 @@ To update:
 Remember that letsencrypt's certificates expire every 90 days, so put the next expiry date in your diary.
 
 Note: letsencrypt is in my home directory, but it is basically a git repository with python scripts in it. Feel free to move it around or to clone the repo somewhere else.
+
+`To obtain a new or tweaked version of this certificate in the future, run
+./letsencrypt-auto certonly`
